@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/* App.css */
+
+/* Genel sayfa ayarları */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 50px;
+}
+
+.to-do-list {
+  background-color: #fff;
+  padding: 30px 50px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  width: 500px; /* biraz daha geniş grid */
+}
+
+.to-do-list h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Input ve Add Butonu */
+.to-do-list div {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #4caf50;
+}
+
+.add-button {
+  background-color: #4caf50;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  white-space: nowrap; /* satır atlamasın */
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.add-button:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+/* Liste */
+ol {
+  list-style-type: decimal;
+  padding-left: 20px;
+}
+
+li {
+  background-color: #f9f9f9;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: 1fr auto auto auto; /* text + 3 buton */
+  gap: 8px;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+li:hover {
+  background-color: #e6f2ea;
+  transform: translateY(-1px);
+}
+
+.text {
+  overflow-wrap: anywhere; /* uzun yazılar taşmasın */
+  font-weight: 500;
+}
+
+/* Liste Butonları */
+li button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  white-space: nowrap; /* satır atlamasın */
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.delete-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #e53935;
+  transform: translateY(-1px);
+}
+
+.up-btn {
+  background-color: #2196f3;
+  color: white;
+}
+
+.up-btn:hover {
+  background-color: #1e88e5;
+  transform: translateY(-1px);
+}
+
